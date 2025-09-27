@@ -1,0 +1,100 @@
+.container {
+  background-color: #282c34;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: white;
+  width: 100%;
+  max-width: 600px;
+}
+
+.pista {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  position: relative;
+  min-height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.luzesContainer {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.goText {
+  color: #00ff00;
+  font-size: 5rem;
+  font-weight: bold;
+  text-shadow: 0 0 15px #00ff00;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.button {
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #21a1f1;
+}
+
+/* Estilos específicos do Projeto 2 */
+.placar {
+  background-color: #3a3f4a;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 1rem;
+}
+
+.placar p {
+  margin: 5px 0;
+  font-size: 1.2rem;
+}
+
+.botoesJogadores {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.5rem;
+}
+
+.buttonPlayer {
+  background-color: #ffc107;
+  color: #282c34;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttonPlayer:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.resultado {
+    font-size: 1.5rem;
+    color: #ffc107;
+}
+
+.resultado small {
+    display: block;
+    font-size: 1rem;
+    color: #ccc;
+}
