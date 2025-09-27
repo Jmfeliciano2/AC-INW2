@@ -3,9 +3,9 @@
 
 Grupo - 3 EMIB:
 
-Pedro Pereira
-Nicolas da Silva
-Arthur Cordão
+Pedro Pereira <br>
+Nicolas da Silva <br>
+Arthur Cordão <br>
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
