@@ -1,14 +1,11 @@
 // pages/index.js
 
-// Importa o componente que foi exportado como "default"
 import Projeto1 from '../components/Projeto1';
 import Projeto2 from '../components/Projeto2';
 import Luz from '../components/Luz';
 
-// Este é o componente que representa a sua página inicial
 export default function Home() {
   return (
-    // No Pages Router, é comum ter um div ou fragmento principal
     <>
       <Head>
         <title>Projetos de Corrida</title>
