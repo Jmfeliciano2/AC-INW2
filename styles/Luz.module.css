@@ -13,7 +13,7 @@
 }
 
 .green {
-  background-color: #004d00;
+  background-color: #8B0000;
 }
 
 .on.red {
@@ -22,6 +22,6 @@
 }
 
 .on.green {
-  background-color: #00ff00;
-  box-shadow: 0 0 25px #00ff00, 0 0 40px #00ff00;
+  background-color: #008000;
+  box-shadow: 0 0 25px #008000, 0 0 40px #008000;
 }

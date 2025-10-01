@@ -74,7 +74,7 @@
 }
 
 .buttonPlayer {
-  background-color: #ffc107;
+  background-color: #FFA500;
   color: #282c34;
   border: none;
   padding: 10px 20px;
@@ -90,7 +90,7 @@
 
 .resultado {
     font-size: 1.5rem;
-    color: #ffc107;
+    color: #FFA500;
 }
 
 .resultado small {
